@@ -134,8 +134,8 @@ export default function DatenschutzPage() {
           <p>
             Wenn Sie Fragen zu dieser Datenschutzerklärung oder zur Verarbeitung Ihrer
             personenbezogenen Daten haben, kontaktieren Sie uns bitte unter:{" "}
-            <a href="mailto:gelenkwerkphysio@gmail.com" className="text-teal hover:underline">
-              gelenkwerkphysio@gmail.com
+            <a href="mailto:info@gelenkwerk.ch" className="text-teal hover:underline">
+              info@gelenkwerk.ch
             </a>
           </p>
         </Section>
@@ -176,7 +176,7 @@ export default function DatenschutzPage() {
           <p>
             Sollten Sie einen Termin nicht wahrnehmen können, bitten wir um rechtzeitige Stornierung
             mindestens 24 Stunden im Voraus per E-Mail oder telefonisch unter{" "}
-            <a href="tel:+41764621172" className="text-teal hover:underline">076 462 11 72</a>.
+            <a href="tel:+41766245850" className="text-teal hover:underline">076 624 58 50</a>.
             Bei kurzfristigen Absagen behalten wir uns vor, eine Ausfallgebühr zu erheben
             (30 Min. CHF 50.00 / 45 Min. CHF 75.00 / 60 Min. CHF 100.00). Der Kunde / Patient
             hat den Ausfall eines von ihm versäumten Behandlungstermins zum vereinbarten
@@ -220,8 +220,8 @@ export default function DatenschutzPage() {
         <Section number="9" title="Kontakt">
           <p>
             Für Fragen oder Anliegen können Sie uns jederzeit unter folgender Adresse kontaktieren:{" "}
-            <a href="mailto:gelenkwerkphysio@gmail.com" className="text-teal hover:underline">
-              gelenkwerkphysio@gmail.com
+            <a href="mailto:info@gelenkwerk.ch" className="text-teal hover:underline">
+              info@gelenkwerk.ch
             </a>
           </p>
         </Section>
