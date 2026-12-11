@@ -128,7 +128,7 @@ export default function FaqPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href={`tel:${"+41762245850".replace(/\s/g, "")}`}
+              href={`tel:${"+41766245850".replace(/\s/g, "")}`}
               className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-teal text-teal font-body text-[14px] font-semibold no-underline hover:bg-teal hover:text-white transition-colors duration-300"
             >
               +41 76 624 58 50

@@ -128,6 +128,7 @@ export function buildOrganizationSchema() {
     taxID: CONTACT.businessId,
     address: postalAddress,
     geo,
+    hasMap: CONTACT.mapsUrl,
     openingHoursSpecification: openingHours,
     priceRange: "CHF 77–152",
     currenciesAccepted: "CHF",

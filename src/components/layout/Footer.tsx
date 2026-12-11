@@ -81,8 +81,27 @@ export default function Footer({ onNavigate, onBooking }: FooterProps) {
                   {phone}
                 </a>
               ))}
-              {CONTACT.businessId && (
+              {CONTACT.email && (
+                <a
+                  href={`mailto:${CONTACT.email}`}
+                  className="block text-white/60 no-underline hover:text-teal-light transition-colors"
+                >
+                  {CONTACT.email}
+                </a>
+              )}
+              {CONTACT.secureEmail && (
                 <div className="mt-3 text-xs leading-6 text-white/45">
+                  {t.footer.secureEmail}:{" "}
+                  <a
+                    href={`mailto:${CONTACT.secureEmail}`}
+                    className="text-white/60 no-underline hover:text-teal-light transition-colors"
+                  >
+                    {CONTACT.secureEmail}
+                  </a>
+                </div>
+              )}
+              {CONTACT.businessId && (
+                <div className="text-xs leading-6 text-white/45">
                   {t.footer.businessId}: {CONTACT.businessId}
                 </div>
               )}

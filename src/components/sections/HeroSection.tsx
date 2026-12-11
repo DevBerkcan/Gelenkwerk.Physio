@@ -60,14 +60,14 @@ export default function HeroSection({ onNavigate, onBooking }: HeroSectionProps)
           transition={{ duration: 0.85, ease, delay: 0.25 }}
           className="font-display text-[clamp(42px,8vw,88px)] font-normal text-white leading-[1.05] mb-3"
         >
-          Gelenkwerk
+          Gelenkwerk Physiotherapie
         </motion.h1>
 
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.75, ease, delay: 0.4 }}
-          className="font-body text-[clamp(14px,2.2vw,20px)] text-white/80 tracking-[6px] uppercase mb-10 font-light"
+          className="font-body text-[clamp(14px,2.2vw,20px)] text-white/80 tracking-[3px] uppercase mb-10 font-light"
         >
           {t.hero.subtitle}
         </motion.h2>

@@ -10,7 +10,7 @@ export const SITE_CONFIG = {
     "Individuelle physiotherapeutische Behandlungen und therapeutische Massagen in Basel.",
   url: "https://www.gelenkwerk.ch",
   bookingUrl:
-    "https://www.tbooking.ch/de/book/4743-6727?embedded=true&primary-color=9d5151&secondary-color=0274be",
+    "https://www.tbooking.ch/de/book/4743-6727?embedded=true&primary-color=cb4f53&secondary-color=0274be",
 } as const;
 
 // ─── Contact Information ───
@@ -22,7 +22,10 @@ export const CONTACT: ContactInfo = {
     city: "Basel",
   },
   phone: ["+41 61 220 50 00", "+41 76 624 58 50"],
+  email: "info@gelenkwerk.ch",
+  secureEmail: "gelenkwerk@physio-hin.ch",
   businessId: "CHE-261.683.274",
+  mapsUrl: "https://maps.app.goo.gl/grtp33x6VF6SGgVa7",
   instagram: "https://www.instagram.com/gelenkwerk/",
 };
 

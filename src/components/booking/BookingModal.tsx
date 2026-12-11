@@ -78,7 +78,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
         <div className="w-full">
           <iframe
             id="t-booking"
-            src="https://www.tbooking.ch/de/book/4743-6727?embedded=true&primary-color=9d5151&secondary-color=0274be"
+            src="https://www.tbooking.ch/de/book/4743-6727?embedded=true&primary-color=cb4f53&secondary-color=0274be"
             style={{ width: "100%", minHeight: "600px", border: "none" }}
             allow="camera *"
           />

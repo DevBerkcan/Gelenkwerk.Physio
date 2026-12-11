@@ -17,6 +17,7 @@ export default function KontaktSection({ onBooking }: KontaktSectionProps) {
       icon: MapPin,
       title: t.contact.address,
       content: `${CONTACT.address.street}\n${CONTACT.address.zip} ${CONTACT.address.city}`,
+      mapsUrl: CONTACT.mapsUrl,
     },
     {
       icon: Phone,
@@ -102,8 +103,20 @@ export default function KontaktSection({ onBooking }: KontaktSectionProps) {
                             </div>
                           </div>
                         ) : (
-                          <div className="font-body text-sm text-brand-muted leading-relaxed whitespace-pre-line">
-                            {item.content}
+                          <div>
+                            <div className="font-body text-sm text-brand-muted leading-relaxed whitespace-pre-line">
+                              {item.content}
+                            </div>
+                            {item.mapsUrl && (
+                              <a
+                                href={item.mapsUrl}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="inline-block mt-1 font-body text-[13px] font-semibold text-teal no-underline hover:underline"
+                              >
+                                {t.contact.openMap} →
+                              </a>
+                            )}
                           </div>
                         )}
                       </div>
@@ -141,7 +154,7 @@ export default function KontaktSection({ onBooking }: KontaktSectionProps) {
           <Reveal delay={0.3} direction="left">
             <div className="rounded-3xl overflow-hidden h-full min-h-[480px] border border-teal-pale shadow-[0_4px_24px_rgba(26,138,125,0.06)]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2692.5!2d7.5885!3d47.5495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4791b9a8d7c2e5a7%3A0x0!2sElisabethenstrasse+41%2C+4051+Basel!5e0!3m2!1sde!2sch!4v1700000000000"
+                src="https://www.google.com/maps?q=Gelenkwerk+Physiotherapie,+Elisabethenstrasse+41,+4051+Basel&z=16&output=embed"
                 width="100%"
                 height="100%"
                 className="border-0 min-h-[480px]"

@@ -51,7 +51,9 @@ export interface ContactInfo {
   };
   phone: string[];
   email?: string;
+  secureEmail?: string;
   businessId?: string;
+  mapsUrl?: string;
   instagram?: string;
 }
 
