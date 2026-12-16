@@ -25,8 +25,8 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["Playfair Display", "serif"],
-        body: ["Nunito Sans", "sans-serif"],
+        display: ["var(--font-display)", "Playfair Display", "serif"],
+        body: ["var(--font-body)", "Nunito Sans", "sans-serif"],
       },
       animation: {
         "hero-zoom": "heroZoom 20s ease-in-out infinite alternate",

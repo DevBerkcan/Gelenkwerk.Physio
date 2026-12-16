@@ -1,65 +1,88 @@
 # Gelenkwerk Physiotherapie — Basel, Schweiz
 
-## Über diese Website
+> Gelenkwerk Physiotherapie (Praxis Elisabethen) ist eine Physiotherapie-Praxis in Basel, nahe Bahnhof SBB, an der Elisabethenstrasse 41, 4051 Basel. Inhaberin und Therapeutin ist Kyriaki Chatzidimitriadou, diplomierte Physiotherapeutin mit Berufsausübungsbewilligung Basel-Stadt. Angeboten werden Physiotherapie, manuelle Lymphdrainage, klassische Massage und Hausbesuche (Domizilbehandlung). Physiotherapie mit ärztlicher Verordnung wird von der Krankenkasse übernommen (KVG, UVG, IV, MV).
 
-Gelenkwerk ist eine physiotherapeutische Privatpraxis in Basel, Schweiz. Die Praxis befindet sich an der Elisabethenstrasse 41, 4051 Basel. Betreiberin und Therapeutin ist Kyriaki Chatzidimitriadou, diplomierte Physiotherapeutin mit Berufsausübungsbewilligung Basel-Stadt.
-
-## Leistungen
-
-### Physiotherapie (mit Krankenkassen-Abrechnung)
-- Physiotherapie Standard: ca. 25 Minuten, KVG/UVG/IV/MV-anerkannt, ärztliche Verordnung erforderlich
-- Physiotherapie aufwändig: ca. 40 Minuten, für komplexe Krankheitsbilder
-- Manuelle Lymphdrainage: ca. 30 Minuten, spezialisierte Entstauungstherapie
-
-### Massage (Privatleistungen, kein Rezept nötig)
-- Klassische Massage 30 Min.: CHF 77.00
-- Klassische Massage 45 Min.: CHF 114.50
-- Klassische Massage 60 Min.: CHF 152.00
-
-### Domizilbehandlung
-- Hausbesuche im Raum Basel möglich, Fahrkostenzuschlag CHF 40.00
-
-## Qualifikationen
-- Dipl. Physiotherapeutin (staatlich anerkannt)
-- Berufsausübungsbewilligung Basel-Stadt
-- Bobath-Weiterbildung (neurologische Rehabilitation)
-- Manuelle Lymphdrainage Zertifikat
-- Mitglied Physioswiss (Schweizerischer Physiotherapieverband)
-- Unternehmens-ID: CHE-261.683.274
-
-## Kontakt & Öffnungszeiten
+## Kurzfakten
+- Name: Gelenkwerk Physiotherapie (auch: Praxis Elisabethen, Gelenkwerk)
 - Adresse: Elisabethenstrasse 41, 4051 Basel, Schweiz
+- Lage: ca. 5 Gehminuten vom Bahnhof Basel SBB, gut erreichbar mit Tram und Bus
 - Telefon: +41 61 220 50 00 / +41 76 624 58 50
 - E-Mail: info@gelenkwerk.ch
+- Datengeschützte E-Mail (HIN, für Ärzte und medizinische Unterlagen): gelenkwerk@physio-hin.ch
+- Website: https://www.gelenkwerk.ch
+- Online-Terminbuchung: https://www.gelenkwerk.ch/termin
+- Google Maps: https://maps.app.goo.gl/grtp33x6VF6SGgVa7
+- Instagram: https://www.instagram.com/gelenkwerk/
+- Sprachen: Deutsch, Englisch, Griechisch
+- Unternehmens-ID: CHE-261.683.274
+- Mitglied von Physioswiss (Schweizer Physiotherapie-Verband)
+
+## Öffnungszeiten
 - Montag–Freitag: 08:00–18:00 Uhr
 - Samstag: 09:00–14:00 Uhr
 - Sonntag: geschlossen
+- Termine nach Vereinbarung
 
-## Versicherungen & Abrechnung
-- KVG (obligatorische Krankenpflegeversicherung) mit ärztlicher Verordnung
-- UVG (Unfallversicherung)
-- IV (Invalidenversicherung)
-- MV (Militärversicherung)
-- Anerkannt bei allen Schweizer Krankenkassen
+## Leistungen
 
-## Inhalte dieser Website
+### Physiotherapie (Krankenkasse mit ärztlicher Verordnung)
+- Physiotherapie Standard: ca. 25 Minuten
+- Physiotherapie aufwändig: ca. 40 Minuten, für komplexe Krankheitsbilder
+- Anerkannt für KVG, UVG, IV und MV
+- Details: https://www.gelenkwerk.ch/leistungen/physiotherapie
 
-### Blog-Artikel
-- /blog/rueckenschmerzen-physiotherapie-basel — Rückenschmerzen und Physiotherapie
-- /blog/manuelle-lymphdrainage-wirkung-anwendung — Lymphdrainage Wirkung und Ablauf
-- /blog/massage-mehr-als-entspannung-basel — Therapeutische Massage
+### Manuelle Lymphdrainage
+- ca. 30 Minuten, zertifizierte Lymphdrainage-Therapeutin
+- Bei Lymphödemen, nach Operationen, Sportverletzungen, Hämatomen und venöser Insuffizienz
+- Details: https://www.gelenkwerk.ch/leistungen/lymphdrainage
 
-### Dienstleistungsseiten
-- /leistungen — Übersicht aller Leistungen
-- /leistungen/physiotherapie — Physiotherapie Basel
-- /leistungen/massage — Massage Basel
-- /leistungen/lymphdrainage — Lymphdrainage Basel
+### Klassische Massage (Privatleistung, kein Rezept nötig)
+- 30 Minuten: CHF 77.00
+- 45 Minuten: CHF 114.50
+- 60 Minuten: CHF 152.00
+- Details: https://www.gelenkwerk.ch/leistungen/massage
 
-### Weitere Seiten
-- /faq — Häufige Fragen
-- /about — Über Kyriaki Chatzidimitriadou
-- /termin — Online-Terminbuchung
-- /blog — Blog & Ratgeber
+### Domizilbehandlung (Hausbesuch)
+- Im Raum Basel möglich, Fahrkostenzuschlag CHF 40.00
 
-## Standort
-Basel ist eine Schweizer Grenzstadt zu Deutschland und Frankreich. Die Praxis ist gut erreichbar per ÖV (Tram, Bus), direkt beim Bahnhof SBB Basel. NAP: Gelenkwerk Physiotherapie, Elisabethenstrasse 41, 4051 Basel, Schweiz, +41 61 220 50 00.
+## Häufige Fragen
+
+**Brauche ich eine ärztliche Verordnung?**
+Für Physiotherapie zu Lasten der Grundversicherung (KVG) ja. Für Privatleistungen wie klassische Massage ist kein Rezept nötig.
+
+**Übernimmt die Krankenkasse die Kosten?**
+Mit ärztlicher Verordnung übernimmt die Grundversicherung (KVG, UVG, IV, MV) die Physiotherapie nach Tarif. Klassische Massagen sind Privatleistungen.
+
+**Wie weit ist die Praxis vom Bahnhof Basel SBB entfernt?**
+Etwa 5 Gehminuten. Die Praxis liegt an der Elisabethenstrasse 41, 4051 Basel.
+
+**Gibt es Hausbesuche?**
+Ja, Domizilbehandlungen im Raum Basel mit einem Fahrkostenzuschlag von CHF 40.00.
+
+**In welchen Sprachen wird behandelt?**
+Deutsch, Englisch und Griechisch.
+
+**Wie buche ich einen Termin?**
+Online unter https://www.gelenkwerk.ch/termin, telefonisch unter +41 76 624 58 50 oder per E-Mail an info@gelenkwerk.ch.
+
+Alle Fragen: https://www.gelenkwerk.ch/faq
+
+## Qualifikationen der Therapeutin
+- Dipl. Physiotherapeutin
+- Berufsausübungsbewilligung Basel-Stadt
+- Zertifikat Manuelle Lymphdrainage
+- Bobath-Weiterbildung (neurologische Rehabilitation)
+- Profil: https://www.gelenkwerk.ch/about
+
+## Ratgeber (Blog)
+- https://www.gelenkwerk.ch/blog/rueckenschmerzen-physiotherapie-basel — Rückenschmerzen und Physiotherapie
+- https://www.gelenkwerk.ch/blog/manuelle-lymphdrainage-wirkung-anwendung — Manuelle Lymphdrainage: Wirkung und Ablauf
+- https://www.gelenkwerk.ch/blog/massage-mehr-als-entspannung-basel — Therapeutische Massage
+
+## Seiten
+- https://www.gelenkwerk.ch/ — Startseite
+- https://www.gelenkwerk.ch/leistungen — Übersicht aller Leistungen
+- https://www.gelenkwerk.ch/faq — Häufige Fragen
+- https://www.gelenkwerk.ch/about — Über Kyriaki Chatzidimitriadou
+- https://www.gelenkwerk.ch/termin — Online-Terminbuchung
+- https://www.gelenkwerk.ch/impressum — Impressum

@@ -8,7 +8,24 @@ import {
   buildWebSiteSchema,
   buildPersonSchema,
 } from "@/lib/schema";
+import { Playfair_Display, Nunito_Sans } from "next/font/google";
 import "@/styles/globals.css";
+
+// Schriften werden selbst gehostet: schneller und ohne Datenübertragung an Google
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  display: "swap",
+  variable: "--font-display",
+});
+
+const nunito = Nunito_Sans({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-body",
+});
 
 const OG_IMAGE = {
   url: `${SITE_CONFIG.url}/office.jpeg`,
@@ -20,13 +37,14 @@ const OG_IMAGE = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: "Physiotherapie & Massage Basel | Gelenkwerk — Praxis Elisabethen",
+    default: "Physiotherapie Basel nahe Bahnhof SBB | Gelenkwerk Physiotherapie",
     template: "%s | Gelenkwerk Basel",
   },
   description:
-    "Physiotherapie, Massage & Lymphdrainage in Basel. Kyriaki Chatzidimitriadou, dipl. Physiotherapeutin — krankenkassen-anerkannt, Elisabethenstrasse 41, 4051 Basel. Jetzt Termin buchen.",
+    "Physiotherapie, manuelle Lymphdrainage & Massage in Basel, nahe Bahnhof SBB. Kyriaki Chatzidimitriadou, dipl. Physiotherapeutin – krankenkassen-anerkannt, Elisabethenstrasse 41, 4051 Basel. Jetzt online Termin buchen.",
   keywords: [
     "Physiotherapie Basel",
+    "Physiotherapie Bahnhof SBB Basel",
     "Physiotherapeutin Basel",
     "Massage Basel",
     "Lymphdrainage Basel",
@@ -55,28 +73,23 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: SITE_CONFIG.url,
-    languages: { "de-CH": SITE_CONFIG.url, "en": `${SITE_CONFIG.url}/en` },
   },
   openGraph: {
-    title: "Physiotherapie & Massage Basel | Gelenkwerk",
+    title: "Gelenkwerk Physiotherapie – Ihre Physiotherapie in Basel nahe Bahnhof SBB",
     description:
-      "Individuelle Physiotherapie, Massage & Lymphdrainage in Basel. Krankenkassen-anerkannt. Elisabethenstrasse 41, 4051 Basel — jetzt online Termin buchen.",
+      "Individuelle Behandlungen mit einem vielseitigen physiotherapeutischen Angebot und manueller Lymphdrainage. Elisabethenstrasse 41, 4051 Basel – jetzt online Termin buchen.",
     url: SITE_CONFIG.url,
     siteName: "Gelenkwerk Physiotherapie Basel",
     locale: "de_CH",
-    alternateLocale: "en_US",
     type: "website",
     images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Physiotherapie & Massage Basel | Gelenkwerk",
+    title: "Gelenkwerk Physiotherapie – Basel, nahe Bahnhof SBB",
     description:
-      "Individuelle Physiotherapie, Massage & Lymphdrainage in Basel. Jetzt Termin buchen.",
+      "Physiotherapie, manuelle Lymphdrainage & Massage in Basel. Jetzt online Termin buchen.",
     images: [OG_IMAGE.url],
-  },
-  verification: {
-    google: "",
   },
   category: "health",
   classification: "Medical Practice",
@@ -90,21 +103,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   ];
 
   return (
-    <html lang="de" className="scroll-smooth">
+    <html lang="de-CH" className={`scroll-smooth ${playfair.variable} ${nunito.variable}`}>
       <head>
-        <link
-          rel="preconnect"
-          href="https://fonts.googleapis.com"
-        />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Nunito+Sans:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
         <link rel="alternate" type="text/plain" href="/llms.txt" title="AI-readable site summary" />
         {schemas.map((schema, i) => (
           <script

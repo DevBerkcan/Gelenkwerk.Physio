@@ -31,14 +31,8 @@ const openingHours = [
   },
 ];
 
-// ─── Aggregate Rating ───
-const aggregateRating = {
-  "@type": "AggregateRating",
-  ratingValue: "5",
-  reviewCount: "47",
-  bestRating: "5",
-  worstRating: "1",
-};
+// Google-Unternehmensprofil (stabiler CID-Link)
+export const GOOGLE_MAPS_CID_URL = "https://maps.google.com/?cid=2957272074986278875";
 
 // ─── Geo ───
 const geo = {
@@ -52,20 +46,18 @@ export function buildPersonSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Person",
+    "@id": `${BASE_URL}/about#person`,
     name: THERAPIST_NAME,
     jobTitle: "Dipl. Physiotherapeutin",
+    knowsLanguage: ["de", "el", "en"],
     description:
       "Diplomierte Physiotherapeutin mit Berufsausübungsbewilligung Basel-Stadt, spezialisiert auf Physiotherapie, Massage und manuelle Lymphdrainage.",
     url: `${BASE_URL}/about`,
     image: `${BASE_URL}/logoo_transparent.png`,
     telephone: CONTACT.phone[0],
-    email: "info@gelenkwerk.ch",
+    email: CONTACT.email,
     address: postalAddress,
-    worksFor: {
-      "@type": "MedicalBusiness",
-      name: PRACTICE_NAME,
-      url: BASE_URL,
-    },
+    worksFor: { "@id": `${BASE_URL}/#organization` },
     knowsAbout: [
       "Physiotherapie",
       "Manuelle Lymphdrainage",
@@ -108,7 +100,7 @@ export function buildPersonSchema() {
 export function buildOrganizationSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": ["MedicalBusiness", "LocalBusiness", "Organization"],
+    "@type": ["Physiotherapy", "MedicalBusiness", "LocalBusiness"],
     "@id": `${BASE_URL}/#organization`,
     name: PRACTICE_NAME,
     alternateName: ["Gelenkwerk", "Praxis Elisabethen"],
@@ -124,11 +116,14 @@ export function buildOrganizationSchema() {
     },
     image: [`${BASE_URL}/logoo_transparent.png`, `${BASE_URL}/office.jpeg`],
     telephone: [CONTACT.phone[0], CONTACT.phone[1]],
-    email: "info@gelenkwerk.ch",
+    email: CONTACT.email,
     taxID: CONTACT.businessId,
     address: postalAddress,
     geo,
-    hasMap: CONTACT.mapsUrl,
+    hasMap: GOOGLE_MAPS_CID_URL,
+    isAcceptingNewPatients: true,
+    knowsLanguage: ["de", "el", "en"],
+    slogan: "Ihre Physiotherapie in Basel – nahe Bahnhof SBB",
     openingHoursSpecification: openingHours,
     priceRange: "CHF 77–152",
     currenciesAccepted: "CHF",
@@ -137,16 +132,14 @@ export function buildOrganizationSchema() {
       { "@type": "City", name: "Basel" },
       { "@type": "State", name: "Basel-Stadt" },
     ],
-    sameAs: [
-      CONTACT.instagram,
-      "https://www.physioswiss.ch",
-    ],
-    aggregateRating,
-    employee: {
-      "@type": "Person",
-      name: THERAPIST_NAME,
-      jobTitle: "Dipl. Physiotherapeutin",
+    sameAs: [CONTACT.instagram, GOOGLE_MAPS_CID_URL],
+    memberOf: {
+      "@type": "Organization",
+      name: "Physioswiss",
+      url: "https://www.physioswiss.ch",
     },
+    founder: { "@id": `${BASE_URL}/about#person` },
+    employee: { "@id": `${BASE_URL}/about#person` },
     medicalSpecialty: [
       "Physiotherapy",
       "Manual Therapy",
@@ -170,6 +163,12 @@ export function buildOrganizationSchema() {
         telephone: CONTACT.phone[1],
         contactType: "customer service",
         availableLanguage: ["German", "Greek", "English"],
+        areaServed: "CH",
+      },
+      {
+        "@type": "ContactPoint",
+        email: CONTACT.secureEmail,
+        contactType: "medical records (HIN secure email)",
         areaServed: "CH",
       },
     ],

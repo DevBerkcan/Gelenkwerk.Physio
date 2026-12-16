@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { SITE_CONFIG, CONTACT } from "@/config/site";
+import { SITE_CONFIG } from "@/config/site";
 import { BLOG_POSTS, getPostBySlug, BlogCategory } from "@/config/blog-posts";
 import { GelenkwerkLogo } from "@/components/ui";
 import { ChevronLeft, Clock, Calendar, ArrowRight } from "lucide-react";
@@ -64,28 +64,20 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     "@type": "BlogPosting",
     headline: content.title,
     description: content.excerpt,
-    image: post.image,
+    image: post.image.startsWith("http") ? post.image : `${SITE_CONFIG.url}${post.image}`,
     datePublished: post.date,
     dateModified: post.date,
     url: `${SITE_CONFIG.url}/blog/${post.slug}`,
     inLanguage: "de-CH",
     author: {
       "@type": "Person",
+      "@id": `${SITE_CONFIG.url}/about#person`,
       name: "Kyriaki Chatzidimitriadou",
       jobTitle: "Dipl. Physiotherapeutin",
+      url: `${SITE_CONFIG.url}/about`,
     },
-    publisher: {
-      "@type": "MedicalBusiness",
-      name: SITE_CONFIG.fullName,
-      url: SITE_CONFIG.url,
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: CONTACT.address.street,
-        addressLocality: CONTACT.address.city,
-        postalCode: CONTACT.address.zip,
-        addressCountry: "CH",
-      },
-    },
+    publisher: { "@id": `${SITE_CONFIG.url}/#organization` },
+    about: { "@id": `${SITE_CONFIG.url}/#organization` },
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `${SITE_CONFIG.url}/blog/${post.slug}`,
